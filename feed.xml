@@ -23,6 +23,88 @@
 
 <item>
   <title>
+    <![CDATA[  Levels of Understanding  ]]>
+  </title>
+  <link> jjgarzella.github.io/blog/levels_of_understanding/index.html </link>
+  <guid> jjgarzella.github.io/blog/levels_of_understanding/index.html </guid>
+  <description>
+    <![CDATA[  I describe how I think about how much I understand something  ]]>
+  </description>  
+  
+  <content:encoded>
+    <![CDATA[  <h1 id="levels_of_understanding">Levels of Understanding</h1>
+<p>Given <a href="https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers">various</a> <a href="https://www.nytimes.com/2026/09/10/science/tristan-buckmaster-openai-math-navier-stokes.html">recent</a> <a href="twin-primes-saga">events</a>, there&#39;s been a lot of recent commentary about human understanding of mathematics. In this post, I want to explore this question:</p>
+<blockquote>
+<p>What does human understanding of mathematics even mean?</p>
+</blockquote>
+<p>I actually have a way I like to think about this, which mostly grew as a way for me to survive graduate school &#40;more on that in a sec&#41;. Here&#39;s the basic idea: when we say we understand something, the most important thing to ask is <em>how deeply do we understand?</em></p>
+<p>So with that in mind, how deeply can we understand something?</p>
+<h3 id="level_0_i_heard_someone_say_something">Level 0: I heard someone say something</h3>
+<p>These are all things that I know:</p>
+<ul>
+<li><p>CRISPR is a huge advance in gene editing science, and it&#39;s led to lots of the gene-edited plants we have like cotton candy apples</p>
+</li>
+<li><p>Epinephrine counteracts allergice reactions by binding to immune cells that would otherwise release histamine, and also binding to muscle cells that cause swelling and airway constriction, causing those muscles to relax.</p>
+</li>
+<li><p>The Mitochondria is the powerhouse of the cell.</p>
+</li>
+</ul>
+<p>Do I really know anything about any of these topics? No&#33; But I heard someone say something about it. As long as it&#39;s true, I have Level 0 knowledge.</p>
+<p>Nowadays, that Level 0 understanding often comes from places like google, wikipedia, or asking an AI. But it can just as well come from that time you were chatting with your uncle.</p>
+<h3 id="level_1_vague_picture">Level 1: Vague picture</h3>
+<p>This is the level you might understand something after watching a &#40;good&#41; technical talk or reading a nice survey paper. Generally in good talks, the speaker has the audience in mind. This will lead to them presenting things that you can understand and omitting things that would take too long to explain. You can get a lot of good motivation and general knowledge this way, but it&#39;s important to understand that this knowledge is not detailed.</p>
+<h3 id="level_2_big_picture_understanding">Level 2: Big picture understanding</h3>
+<p>This is the kind of understanding you have when you have some idea of how the details fit together, but you don&#39;t know all of those details. You can get here by exploring something deeper, or even by getting a lot of Level 1 understanding of related things. It&#39;s the deepest level you&#39;ll ever get &quot;by osmosis&quot;, even then osmosis might not be enough to get here.</p>
+<p>The line between what I&#39;m calling &quot;Level 1&quot; and &quot;Level 2&quot; is pretty fuzzy. But looking at my own knowledge, I can see a big difference in what I know about Homological Mirror Symmetry &#40;HMS&#41; and what I know about the Minimal Model Program &#40;MMP&#41;. </p>
+<p>Now, if HMS and MMP sound like alphabet soup to you, know that it doesn&#39;t really matter for the purpose of this article, they&#39;re just two different research topics. If I were to start research in HMS as of this writing, I&#39;d have to spend a long time reading and familiarizing myself with the mathematical objects that appear. On the other hand, I could start doing MMP research very quickly.</p>
+<p>In my own experience as a mathematician, I&#39;ve found that I can have lots of very interesting conversations with experts given only Level 2. Moreover, it&#39;s not that hard to get Level 2 understanding if you spam-read introductions on the arXiv and pay attention to the first 10-15 minutes of math talks. Since I enjoy these conversations so much, I am a Level 2 glutton 😁.</p>
+<p>The defining characteristic of Level 2 is that it does NOT imply a detailed understanding of the technical details.</p>
+<h3 id="level_3_detailed_understanding_of_known_facts">Level 3: Detailed understanding of known facts</h3>
+<p>This is where you would be at if you truly understood &#40;to your chosen definition of &quot;understand&quot;&#41; the technical details in a paper, proof, or topic. There is a sharp distinction from Level 2. Many mathematicians mean precisely this when they say they &quot;understand&quot; something.</p>
+<p>As an example of what I mean, it&#39;s very common for algebraic geometers to have Level 3 understanding of the material in famous textbooks like Atiyah-MacDonald and Hartshorne. As another example, the current standard of publication in mathematics is that there must be enough details for an expert should be able to obtain Level 3 understanding using your paper.</p>
+<p>Obtaining Level 3 understanding has a certain time cost that you can&#39;t completely get around. We tend to judge pre-research-level mathematical &quot;talent&quot; on how fast people can obtain Level 3 understanding.</p>
+<p>In my experience, many mathematicians have a style that tilts them towards having and valuing a lot of Level 2 understanding or Level 3 understanding. The ones who are tilted towards Level 3 we call detail-oriented, and the ones who tilt towards Level 2 we might call big-picture-oriented. </p>
+<h3 id="level_4_expertise">Level 4: Expertise</h3>
+<p>This level supercedes the previous two; Its defining characteristic is that it is <em>experiential</em>. This kind of understanding comes from doing research. </p>
+<p>If you have Level 4 understanding, you know not just what does work, but what approaches won&#39;t work &#40;probably because you&#39;ve tried them&#41;, as well as other things like what the implications would be if you knew certain things, or where this area could go in the future, etc. But it&#39;s more than just a knowledge of the details and the surrounding scenery. As you work with mathematical objects and try understand them, you get a feel for how they work. You develop ideas, or pictures, or intuition for understanding the topics.</p>
+<p>Often, mathematics research is done using a pretty simple algoirthm: first, identify the most obvious strategy; then, try it. If it works, hooray&#33; If it doesn&#39;t try to understand why or how it failed, and come up with a better strategy. Then try your new strategy. The process of going through these iterations gives you a kind of <em>feel</em> for how these objects work. That&#39;s how this is experiential–it comes from an experience, namely the experience of doing research.</p>
+<p>One way you can tell if someone has Level 4 understanding is if they can use that understanding to quickly perform concrete tasks, such as working out details or even new research at will, knowing about the landscape of future tasks that are possible, quickly understanding the research of others, and so on.</p>
+<p>To summarize, Level 4 understanding contains both detailed understanding and intuitive understanding in a way that allows the expert to quickly use that expertise for research-related tasks.</p>
+<p>This level of understanding is the expertise that is one of the major <a href="why-basic-research">outputs of mathematics research</a>. It&#39;s also a kind of <a href="https://arxiv.org/abs/math/9404236">human understanding of math</a> which is valued highly by the mathematics community.</p>
+<h2 id="why_thinking_in_levels_of_understanding_is_helpful">Why thinking in levels of understanding is helpful</h2>
+<p>Part of why I think in terms of levels of understanding is a survival strategy. In graduate school &#40;or just in general&#41;, every mathematician has a problem: there&#39;s too much cool math to learn and not enough time to learn everything. Thinking about levels of understanding helps me to filter what I do and don&#39;t choose to learn.</p>
+<p>For example, my pre-AI strategy was be very liberal about what I understand at Level 2, meanwhile keeping my Level 3 understanding basically on the same topics as my Level 4 understanding and nothing else. </p>
+<p>Moreover, levels help me feel less guilty and more motivated in seminars and talks. It will often happen that I start attending a seminar, with the best of intentions at learning the material at Level 3, which would involve reading outside the seminar itself. But usually, the semester gets a little busy, and all of the sudden I don&#39;t have time. Should I give up and stop going? Well, that&#39;s ok, I just redefine my goal to be Level 2 or Level 1 knowledge, and I&#39;m still happy that I attended.</p>
+<p>I&#39;m sure that the persistent reader &#40;or their favorite AI assistant&#41; will be able to poke holes in this classification; heck, I&#39;ve just put all of understanding into 5 boxes &#40;and the boundaries are kinda hazy too&#41;. And my level of understanding of cognition research, as of this writing, is Level 0. However, as someone whose job includes aquiring understanding, this been a really helpful language.</p>
+<h2 id="in_the_age_of_ai">In the age of AI</h2>
+<p>This is still pretty new, but I think there&#39;s been enough time to make a few observations about the effect of very good AI models on the process of aqcuiring knowledge.</p>
+<p>Firstly, the accessibility of Level 1 and Level 2 knowledge is off the charts. This is both because of AI literature searches, as well as just having AI explain results and papers to you.</p>
+<p>For example, consider attending math talks. In the past, math talks have really been a struggle to understand, mostly because the technical jargon is hard to understand. People often consider their attendance of a talk a success even if they learn <a href="https://math.stanford.edu/~vakil/threethings.html">very little</a>. </p>
+<p>However, there is a new procedure for attending a talk. Start listening with your laptop open. Then, the second you stop don&#39;t understand something, switch from listening to the talk to asking a chatbot about the paper. The chatbot will be able to explain all the main ideas of the paper to you, define whatever you want, and you&#39;ll be able to get Level 1 or Level 2 understanding of the topic, with very little effort.<sup id="fnref:1">[1]</sup></p>
+<p>In theory, AI is also a huge accelerant for Level 3 understanding. Many math papers are written in a way that is very hard to read. One can chat with a chatbot and get a precise understanding much quicker than before. However, I&#39;ve also seen that for many task, Level 3 knowledge isn&#39;t necessary anymore. Instead, people can go for Level 1 or Level 2 understanding and let AI fill up the rest of the gap. Basically, for any question where you only care about <em>what</em> the answer is and not <em>why</em> the answer is true, it&#39;s fully accessible via chatbot, with no requirement to understand something hard to get there.</p>
+<p>Most interestingly, and for many mathematicians, most disturbingly, you are no longer required to get Level 4 understanding to make a document that has a novel proof in it. You can, for a small-ish price, simply ask a bot. This applies to a &quot;one-shot&quot; workflow where your main contribution is to understand what an agent did. It can also apply to a &quot;collaborative&quot; workflow where you have more extended interactions with a bot. In the pre-AI age, the process of finding the proof would have caused you to acquire Level 4 knowledge.</p>
+<p>And that brings us to a major conernt that many people have about heavy use of AI assistants. These assistants remove the need to <em>struggle</em> to aqcuire understanding. The struggle for Level 2 understanding is barely anything. The struggle for Level 3 understanding is real, but the need for Level 3 understanding is much less. And there&#39;s a worry that the demand for Level 4 understanding &#40;which requires struggling by its very nature&#41; might disappear entirely.</p>
+<p>However, based on my <a href="https://calnewport.com/the-good-thing-about-hard-things/">Level 0 knowledge of cognition research</a> &#40;as well as my personal experience, and those of my colleagues and friends&#41;, struggling is actually the key to learning. And it&#39;s especially key to remembering what you&#39;ve learned. </p>
+<p>I think this is a major open meta-mathematical problem. How do we reclaim the struggle to understand in the age of AI? </p>
+<table class="fndef" id="fndef:1">
+    <tr>
+        <td class="fndef-backref">[1]</td>
+        <td class="fndef-content">Of course, if it&#39;s that easy, why go to the talk at all? Why not just skip and talk to the chatbot? Of course you could, but be honest, were you really going to think about that paper if you didn&#39;t go to the talk? </td>
+    </tr>
+</table> ]]>
+  </content:encoded>
+    
+  <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>  
+  
+  
+  <atom:author>
+    <atom:name>Jack J. Garzella</atom:name>
+  </atom:author>
+        
+</item>
+
+<item>
+  <title>
     <![CDATA[  An interesting trend in computer algebra  ]]>
   </title>
   <link> jjgarzella.github.io/blog/rawdogging/index.html </link>
