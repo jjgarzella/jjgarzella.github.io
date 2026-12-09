@@ -1,9 +1,13 @@
 
 @def title = "JJ's Blog"
 
-## In the News
+## Metamathematics
+
+[Levels of Understanding](levels_of_understanding)
 
 [An interesting trend in computer algebra](rawdogging)
+
+## In the News
 
 [Being a young mathematician is brutal right now (Olivia Rodrigo fan fiction)](its-brutal)
 
