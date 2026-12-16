@@ -38,3 +38,7 @@ Browse by tag: [general-audience](/tag/general-audience/) · [code-heavy](/tag/c
 · [math-heavy](/tag/math-heavy/) · [meta-math](/tag/meta-math/)
 
 [All articles in order](allposts)
+
+#### AI Disclosure
+
+My writing is a part of my [soul](hidden-cost-of-ai-art-sanderson). As such, on this blog, I draft, write, and edit articles completely on my own. I definitely use AI for background research sometimes, and I reserve the right to use AI as a spell-checker. Furthermore, the majority of the images and drawings on this blog are AI-generated.
